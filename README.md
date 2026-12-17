@@ -38,5 +38,4 @@ Duplicates: the normalised phone number is the contact's document ID.
 ## Libraries
 Firebase Auth, Firestore, Cloud Messaging (BoM 33.5.1), AndroidX AppCompat, RecyclerView, WorkManager, Material Components.
 
-## Screenshots
-Add to `screenshots/`: login, dashboard, records, delete dialog, contacts, sync progress, admin users.
+
